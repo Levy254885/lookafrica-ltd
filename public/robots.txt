@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+# Add your sitemap after you set the production domain, for example:
+# Sitemap: https://www.your-domain.com/sitemap.xml

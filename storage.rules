@@ -1,0 +1,10 @@
+rules_version = '2';
+
+// Media is stored in Cloudinary. Firebase Storage is not used, so everything is denied.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
